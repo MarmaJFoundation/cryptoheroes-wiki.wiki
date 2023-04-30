@@ -1,4 +1,4 @@
-****Welcome to the Cryptoheroes-wiki wiki!
+**WELCOME TO CRYPTOHEROS WIKI**
 
 **Cryptoheros** is a game that will be familiar to people who have played WoW: PVE gameplay — looting, selling and crafting items, fighting friends against dungeon bosses.
 
