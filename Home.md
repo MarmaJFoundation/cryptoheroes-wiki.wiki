@@ -2,11 +2,13 @@
 
 **Cryptoheros** is a game that will be familiar to people who have played WoW: PVE gameplay — looting, selling and crafting items, fighting friends against dungeon bosses.
 
+# The Rundown
+![Greeting](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/7ae64756-e31e-4c3f-b776-fac8719ddca0)
+
 # **Main Menu**
+![main-menu](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/dd55212c-caba-4024-803c-a07c0f5c0463)
 
-![0_7_IXR7Oc638C7OuB](https://user-images.githubusercontent.com/87497036/152421881-4a3bef63-65b0-47c4-93fe-862b9c4fd10c.png)
-
-In the main menu, we see 3 available characters — knight, mage and ranger. To open access to the character, click on the “+” above the class name. Two icons will appear above the hero — inventory (armor icon) and a dungeon window (axe icon).
+In the main menu, we see 3 available characters — knight, mage and ranger. To open access to the character, click on the “+” above the class name. Three icons will appear above the hero — inventory (armor icon), a dungeon window (axe icon) and a potions window (bottle icon).
 
 ## **Inventory**
 ![0_5y9XoPlARFb-hDSz](https://user-images.githubusercontent.com/87497036/152422178-1d2af6c1-1b1d-4cef-87f6-9e55bcf8d756.png)
