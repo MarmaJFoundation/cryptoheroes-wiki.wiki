@@ -43,6 +43,25 @@ When you defeat the dungeon boss, you will pick up a chest with loot, which you 
 
 Loot for victory
 
+# Potion Window
+![image](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/7a161c16-7a30-44e4-9b4b-f62726124d55)
+
+This is the Potion Window. Here you can see the potions you own, their effects and even buy potions if you lack any. The duration effects of the potion vary very much since it all depends on luck how long your acquired potions last. All the best in your hunt for status effects.
+
+![image](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/06cd8157-fc63-4e5b-a42d-2718f33ff2b4)
+
+Don't be afraid to buy different potions and try out the effects on your gameplay.
+
+![image](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/0c6f43ab-3f0b-4d81-9f07-c56a83e661a1)
+
+Want a quick view of which potion is on which character? Look no further than below your character for that nice indicator and hover over it for the stats.
+
+# Titan Window
+Think you are worthy to be blessed by the hands of the Ancient One?
+![image](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/e29afadf-7f21-48b5-8125-ab9be4cdf5df)
+
+For those that are worthy of it, the Titan will descend once a week to bless you with amazing items unlike any you may have gotten to that point. Work hard and the titan will acknowledge you and your efforts!
+
 # **The Market**
 ![image](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/3d16570a-3e15-40ba-8cdf-e759339a5c12)
 
