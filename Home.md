@@ -2,7 +2,7 @@
 
 **Cryptoheros** is a game that will be familiar to people who have played WoW: PVE gameplay — looting, selling and crafting items, fighting friends against dungeon bosses.
 
-## **Main Menu**
+# **Main Menu**
 
 ![0_7_IXR7Oc638C7OuB](https://user-images.githubusercontent.com/87497036/152421881-4a3bef63-65b0-47c4-93fe-862b9c4fd10c.png)
 
@@ -14,13 +14,13 @@ In the main menu, we see 3 available characters — knight, mage and ranger. To 
 In the inventory window, you can see the characteristics of your character, equipment and backpack, as well as the “sell item” and “drop item” functions.
 
 
-## **Hero Equipment**
+### **Hero Equipment**
 ![0_2knKyzgAHwxO5R5Y](https://user-images.githubusercontent.com/87497036/152422329-5c95add5-7dd9-4c34-87bb-66556bda1ef5.png)
 
 As you progress in the game, you will receive new equipment, hovering over which will show the characteristics of the item. To equip an item on a character, drag the item to the appropriate slot.
 Dungeons
 
-## **Dungeon Window**
+# **Dungeon Window**
 ![0_2Pq1g-ZsLBOHNx8n](https://user-images.githubusercontent.com/87497036/152422349-df7d4aa9-5c46-4ef1-917f-40134769cee7.png)
 
 The dungeon window shows 4 dungeons with different difficulty — easy, medium, hard and hell. Each dungeon also has its own characteristics. You will need one key for the hike. At the start, you are given 25 keys (i.e. 25 dungeon trips). After the start keys run out, you can buy more of them. (100 keys for 0.2 NEAR).
@@ -38,7 +38,7 @@ When you defeat the dungeon boss, you will pick up a chest with loot, which you 
 
 Loot for victory
 
-## **The Market**
+# **The Market**
 ![0_e_NwhrodgPweXIrK](https://user-images.githubusercontent.com/87497036/152422599-7296e2b8-6d63-4c24-8946-667fa9778569.png)
 
 In the “Market” tab in the main menu, you can make transactions for in-game items. All transactions in the game take place in in-game PXT tokens, and the commission is paid in NEAR tokens. Sorting of items is available on the left (after selecting the sort, click the “Search” button, also click this button if you do not have any items displayed). At the top there are 4 tabs — “search”, “sell”, “auctions”, “completed”.
@@ -59,7 +59,7 @@ In the “completed” window, you can see the history of your purchases and sal
 
 
 
-## **The Forge**
+# **The Forge**
 ![0_IbARdsNDsItJC3nM](https://user-images.githubusercontent.com/87497036/152422715-b45c5b44-6021-4b77-a2b6-6261e8bcb073.png)
 
 In the “Forge” window, you can smelt two of your items and there is an opportunity to get one of a better quality. To smelt items, drag them to the appropriate slots and click the “Forge” button. Please note that there is a chance to destroy your items.
@@ -69,7 +69,7 @@ In the “Forge” window, you can smelt two of your items and there is an oppor
 ![0_Lm8iw6Do1q_0H_jK](https://user-images.githubusercontent.com/87497036/152422749-5960ebb0-5c42-4ad2-a29f-6a854aa9b739.png)
 
 
-## **Group Raids**
+# **Group Raids**
 ![0_9UqxTpBmNAz6xzTc](https://user-images.githubusercontent.com/87497036/152422771-7b8f2ec5-751a-474f-8e10-b4c1dcdbf241.png)
 
 ![0_xx1qPE9ulOLBZRsh](https://user-images.githubusercontent.com/87497036/152422781-6f6ada06-1121-41f1-9de1-f85b5cca8328.png)
@@ -77,5 +77,5 @@ In the “Forge” window, you can smelt two of your items and there is an oppor
 In group raids, you can assemble a team of up to 8 people (just click “create a team”) or join an existing one and fight the Valefar boss. The boss fight also costs one dungeon key. At the end of each week, the best teams in terms of the number of boss kills (their number depends on the difficulty of the boss) receive reward tokens. Valefar has 4 difficulties, which also determine the weekly reward.
 
 
-## **The Leaderboard**
+# **The Leaderboard**
 In the leaderboard, you can see who takes the lead in each class, as well as see where you are.
