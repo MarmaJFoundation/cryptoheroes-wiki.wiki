@@ -1,6 +1,7 @@
 > Before you get started: If you would like to watch a video tutorial instead see [here](https://www.mintbase.xyz/meta/mjr.mintbase1.near%3Ad7dca9c1035af72e5e3613a75e55699d)!
 
 **WELCOME TO CRYPTOHEROES WIKI**
+![CHBAnner](https://github.com/MarmaJFoundation/cryptoheroes-wiki/assets/93423666/685f6374-7997-4426-aa18-968a7377d866)
 
 **Cryptoheroes** is a game that will be familiar to people who have played WoW: PVE gameplay — looting, selling and crafting items, fighting friends against dungeon bosses.
 
